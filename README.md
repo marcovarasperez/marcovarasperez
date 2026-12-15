@@ -12,6 +12,10 @@
   <a href="mailto:marcovarasperez@gmail.com"><img src="https://img.shields.io/badge/Email-Escr%C3%ADbeme-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar un correo"></a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=marcovarasperez&label=Profile%20views&color=0e75b6&style=flat" alt="Visitas al perfil">
+</p>
+
 ## ⭐ Proyecto estrella: MausFit
 
 <p align="center">
