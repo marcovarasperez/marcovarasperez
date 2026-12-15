@@ -40,6 +40,8 @@
   <a href="https://github.com/marcovarasperez/MausFit-Releases/releases"><img src="https://img.shields.io/github/downloads/marcovarasperez/MausFit-Releases/total?label=Descargas&color=FFC72C" alt="Descargas totales de MausFit"></a>
 </p>
 
+> 🛡️ **¿Te sale un aviso al instalarla?** Es normal en apps que no vienen de una tienda. [Por qué aparece y cómo comprobar que es segura](https://github.com/marcovarasperez/MausFit-Releases#es-segura-por-qué-sale-un-aviso-al-instalarla).
+
 **Qué ofrece**
 
 - 🐭 **Rango por músculo:** siete niveles de fuerza, de Hierro a Maestro, sobre un mapa corporal.
