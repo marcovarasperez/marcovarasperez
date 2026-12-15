@@ -36,6 +36,10 @@
   <a href="https://github.com/marcovarasperez/MausFit-Releases/releases/latest"><b>Descargar para Android o Windows</b></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/marcovarasperez/MausFit-Releases/releases"><img src="https://img.shields.io/github/downloads/marcovarasperez/MausFit-Releases/total?label=Descargas&color=FFC72C" alt="Descargas totales de MausFit"></a>
+</p>
+
 **Qué ofrece**
 
 - 🐭 **Rango por músculo:** siete niveles de fuerza, de Hierro a Maestro, sobre un mapa corporal.
